@@ -22,7 +22,7 @@ const LandingSection = () => {
         </p>
 
         <div className="flex flex-col items-center gap-8">
-          <button className="bg-[#053D39] text-white px-16 py-4 rounded-full border-2 border-[#03FF9E] font-medium text-lg">
+          <button className="bg-[#053D39] text-white px-16 h-[53px] rounded-full border-2 border-[#03FF9E] font-medium text-lg">
             Connect Now
           </button>
 
