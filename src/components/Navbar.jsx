@@ -85,7 +85,7 @@ const Navbar = ({ active, setActive, openMenu, setOpenMenu }) => {
             </h2>
           ))}
 
-          <button className="bg-[#00AE6B] text-white px-10 py-3 rounded-full border-2 border-[#03FF9E] text-xl">
+          <button className="bg-[#00AE6B] text-white px-10 h-[53px] rounded-full border-2 border-[#03FF9E] text-xl">
             Get in Touch
           </button>
         </div>
