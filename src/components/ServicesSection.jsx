@@ -13,7 +13,7 @@ const ServicesSection = () => {
         <h2 className="text-2xl font-bold text-white mb-2 text-center xl:text-left">
           Amplify Your Brand's Online Impact{" "}
         </h2>
-        <p className="text-lg text-[#D3D3D3]  leading-relaxed text-center xl:text-left">
+        <p className="text-lg text-[#D3D3D3]  leading-relaxed text-center xl:text-left px-5 sm:px-0">
           Transform Your Social MediaPresence into a Powerful Marketing Asset
           with Our Expert Solutions
         </p>
