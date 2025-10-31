@@ -8,7 +8,7 @@ const SectionHeader = ({ badgeText, title, highlightedText, description }) => {
       <h2 className="text-3xl lg:text-5xl font-bold text-white mb-8">
         {title} <span className="text-[#00AE6B]">{highlightedText}</span>
       </h2>
-      <p className="text-xl  text-[#D3D3D3] mb-12 leading-relaxed px-2">
+      <p className="text-xl  text-[#D3D3D3] mb-12 leading-relaxed px-5 sm:px-0">
         {description}
       </p>
     </div>
